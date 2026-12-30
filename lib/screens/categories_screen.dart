@@ -34,6 +34,13 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
         foregroundColor: Colors.white,
         actions: [
           IconButton(
+            icon: const Icon(Icons.favorite),
+            tooltip: 'Favorite Recipes',
+            onPressed: () {
+              Navigator.pushNamed(context, '/favorites');
+            },
+          ),
+          IconButton(
             icon: const Icon(Icons.shuffle),
             tooltip: 'Recipe of the Day',
             onPressed: () {
